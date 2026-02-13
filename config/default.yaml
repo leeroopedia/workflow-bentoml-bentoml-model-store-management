@@ -1,0 +1,29 @@
+# BentoML Model Store Management — Default Configuration
+#
+# This file documents common configuration options for the BentoML
+# Model Store. BentoML reads configuration from environment variables
+# and the bentoml config file (~/.bentoml/configuration.yaml).
+#
+# See: https://docs.bentoml.com/en/latest/guides/configuration.html
+
+# The BENTOML_HOME environment variable controls where the model store
+# and other BentoML artifacts are stored. Default: ~/bentoml
+# export BENTOML_HOME=~/bentoml
+
+# Model store settings
+model_store:
+  # Default labels applied to all models saved via this workflow
+  default_labels:
+    managed_by: "model-store-workflow"
+
+  # Export settings
+  export:
+    # Default output format: bentomodel, tar, gz, xz, bz2, zip, folder
+    default_format: "bentomodel"
+
+# BentoCloud settings (for push/pull)
+# Authentication is configured via: bentoml cloud login
+cloud:
+  # Default endpoint
+  endpoint: "https://cloud.bentoml.com"
+  # Set BENTO_CLOUD_API_KEY env var for non-interactive auth

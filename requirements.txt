@@ -1,0 +1,12 @@
+bentoml>=1.4.0
+# Optional: for HuggingFace model loading
+# huggingface_hub
+# transformers
+# torch
+# Optional: for S3 export/import
+# fs-s3fs
+# Optional: for running examples
+# scikit-learn
+# numpy
+# Optional: for tests
+# pytest>=7.0
